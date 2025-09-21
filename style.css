@@ -1,0 +1,541 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+ 
+h1{
+    font-family: futura;
+}
+p{
+    font-family: helvec;
+}
+@font-face {
+    font-family: helvec;
+    src: url("HelveticaNowText-Regular.ttf");
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: #F7F7F7;
+}
+
+.page1{
+    min-height: 100vh;
+    position: relative;
+    width: 100%;
+    padding-top: 35vh;
+     
+}
+ 
+.page1 > h1{
+    
+
+    text-transform: uppercase;
+    font-size: 16vw;
+    font-family: futura;
+    letter-spacing: -8px;
+    text-align: center;
+    line-height: 14vw;
+ 
+}
+
+.book-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    height: 100vh;
+     
+}
+
+.book-container img{
+    margin-top: -7vw;
+    height: 52vw;
+}
+
+.button{
+    position: absolute;
+    right: 21.0%;
+    top: 49%;
+    height: 18vw;
+    width: 18vw;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     
+}
+
+.button h1{
+    font-size: 3vw;
+    letter-spacing: 0.1vw;
+    font-family: futura;
+
+     
+}
+
+h2{
+    font-family: helvec;
+    position: absolute;
+    letter-spacing: 1vw;
+    font-size: 0.8vw;
+    font-weight: 900;
+    animation: spin 20s linear infinite;
+    
+    
+}
+
+ @keyframes spin {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+
+.page2{
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    
+}
+.shop{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.shop h1{
+    font-family: futura;
+    font-size: 5.5vw;
+    padding-bottom: 2vw;
+}
+.shop p{
+    font-family: helvec;
+    width: 82%;
+    text-align: center;
+    padding-bottom: 2vw;
+    line-height: 2.2vw;
+    font-weight: 500;
+     
+
+}
+
+.shop button{
+    background-color: transparent;
+    border: none;
+    font-family: helvec;
+    border-bottom:  1px solid black;
+    padding-bottom: 1vw;
+}
+
+.shop div{
+    padding-top:4.0vw ;
+    font-family: helvec;
+    text-transform: uppercase;
+    width: auto;
+}
+
+.space{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80vw;
+}
+hr{
+    background-color: black;
+}
+
+.page2content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+ 
+.page2content img{
+    margin-left: 1vw;
+    height: 100%;
+    width: 100%;
+ 
+    
+}
+ 
+
+.button-container{
+
+     
+    min-height: 200px;
+    width: 100vw;
+    position:absolute;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2vw;
+}
+
+.button-container .btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:#DCC0B4;
+    height: 1vh;
+    width: 27vw;
+    z-index: 9999;
+    border-radius: 30px;
+    cursor: pointer;
+
+}
+
+.button-container .btn i{
+     margin-bottom: 3.7vw;
+    padding-left: 3vw;
+    font-size: 1vw;
+}
+
+.button-container .btn p{
+    margin-bottom: 1.8vw;
+    text-align: right;
+    margin-left: 1vw;
+}
+
+.button-container .btn .ri-arrow-right-s-line{
+    font-size: 1.5vw;
+    margin-right: 2vw;
+
+}
+
+
+ 
+ 
+ 
+.bold{
+     font-family: helvec;
+    font-family: 9000;
+}
+
+
+
+.page3{
+    margin-top: -4vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+    height: 100%;
+    width: 100%;
+}
+  
+.page3 .left{
+    width: 80vw;
+}
+
+.page3 .left h1{
+    font-size: 7vw;
+    text-transform: uppercase;
+    padding-left: 7.5vw;
+    line-height: 7vw;
+}
+
+.page3 .right{
+    
+    width: 20vw;
+    padding-right: 5vw;
+}
+.page3 .right p{
+    margin-top: 12vw;
+    font-size: 2vw;
+    padding-bottom: 4vw;
+    text-align: left;
+}
+
+.page3 .right button{
+    background-color: transparent;
+    border: none;
+    font-family: helvec;
+    font-size: 1.2vw;
+    text-transform: uppercase;
+    border-bottom:  1px solid black;
+    padding-bottom: 1vw;
+}
+.page4{
+    min-height: 120vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+
+}
+.page4 div{
+
+    height: 55vh;
+    width: 40vw; 
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.page4 div img{
+       
+    height: 100%;
+}
+
+nav{
+    height: 100px;
+    width: 100%;
+    position:fixed;
+    z-index: 9999;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+     z-index: 1000000;
+      
+}
+nav .right{
+     display: flex-start;
+    padding-bottom: 6vw;
+}
+
+nav i{
+    font-size: 1.6vw;
+}
+ul{
+    display: flex;
+    gap: 6vw;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    padding-right: 5vw;
+}
+li{
+    font-size: 1.35vw;
+}
+ 
+a{
+    text-decoration: none;
+    color: #2e2e2e;
+    font-family: helvec;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0vw 1vw;
+    background-color: white;
+    height: 30px;
+    width: 7vw;
+    border-radius: 20px;
+ 
+}
+ 
+.black-out{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    position: absolute;
+    z-index: 100000;
+    color: white;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    top: -100%;
+     
+      
+}
+
+.wrapper{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    position: absolute;
+    z-index: 100000;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+}
+.black-out h1{
+    text-align: right;
+    font-size: 5.5vw;
+    font-family: 90000;
+    line-height: 5.5vw;
+    padding-right: 2.5vw;
+}
+
+.black-out .left{
+    display: flex;
+    gap: 13vw;
+    align-items: end;
+     justify-content: end;
+     padding-left: 2vw;
+    
+     
+}
+
+.black-out .left p{
+    padding-top:29vw;
+    font-size: 1.2vw;
+    color: #b4b4b4;
+    padding-bottom: 2vw;
+     
+}
+.black-out .left a{
+    color: #F7F7F7;
+    display: block;
+    line-height: 2.2vw;
+     
+}
+.ri-menu-line{
+    cursor: pointer;
+}
+/* responsive  */
+
+@media (max-width:412px){
+
+    .page1 h1{
+         
+        letter-spacing: 0.1vw;
+        font-family: futura;
+        font-size: 14vw;
+        font-weight: 900;
+    }
+    
+    .book-container img{
+    margin-top: -125vw;
+    height: 85vw;
+    object-fit: cover;
+
+}
+
+.page1{
+     
+     min-height: 100vh;
+     margin-bottom: -50vh;
+         
+}
+
+.button{
+    position: absolute;
+    right: 10.0%;
+    top: 36%;
+    height: 18vw;
+    width: 18vw;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     
+}
+
+.button h1{
+    font-size: 6vw;
+    letter-spacing: 0.1vw;
+    font-family: futura;
+
+     
+}
+
+h2{
+
+    font-family: futura;
+    position: absolute;
+    letter-spacing: 1vw;
+    font-size: 5px;
+    font-weight: 900;
+    animation: spin 20s linear infinite;
+    
+    
+}
+
+.shop{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.shop h1{
+    font-family: futura;
+    font-size: 10vw;
+    font-weight: 900;
+    padding-bottom: 6vw;
+}
+.shop p{
+    font-family: helvec;
+    width: 82%;
+    text-align: center;
+    padding-bottom: 6vw;
+    line-height: 6vw;
+    font-weight: 500;
+     
+
+}
+.space{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45vw;
+}
+
+.page2content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    
+}
+
+.page2content img{
+    margin-top: 2vh;
+}
+
+
+.button-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap:120vw ;
+}
+ 
+.button-container div{
+    
+    height: 5vh;
+    width: 70vw;
+     
+
+}
+.button-container div i{
+    margin-bottom: 3.7vw;
+    padding-left: 4vw;
+    font-size: 3vw;
+}
+
+.button-container div p{
+     
+    margin-top: 5vw;
+    text-align: right;
+    margin-left: -10vw;
+}
+
+.button-container div .ri-arrow-right-s-line{
+    font-size: 4vw;
+    margin-right: 5vw;
+
+}
+ 
+ 
+
+}
